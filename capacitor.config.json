@@ -1,0 +1,6 @@
+{
+  "appId": "com.yourname.stackdash",
+  "appName": "Stack Dash",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
