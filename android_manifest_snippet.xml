@@ -1,0 +1,4 @@
+<!-- Paste this inside <application> ... </application> in android/app/src/main/AndroidManifest.xml -->
+<meta-data
+    android:name="com.google.android.gms.ads.APPLICATION_ID"
+    android:value="ca-app-pub-2897383553253140~4267735725"/>

@@ -1,0 +1,2 @@
+# Upload this file to the root of your free developer website (e.g. https://yourusername.github.io/app-ads.txt)
+google.com, pub-2897383553253140, DIRECT, f08c47fec0942fa0
